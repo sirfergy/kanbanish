@@ -1,4 +1,4 @@
-# Kanbanish
+# Kanbanish 2.0
 
 A real-time collaborative kanban board. No accounts, no setup - just create a board, share the link, and go.
 

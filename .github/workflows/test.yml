@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [ "main" ]
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ (github.event_name == 'pull_request' || (github.event_name == 'push' && startsWith(github.ref, 'refs/heads/'))) && (github.event.pull_request.number || github.ref) || github.run_id }}
+  cancel-in-progress: true
+
 jobs:
   unit-tests:
     runs-on: [self-hosted, Linux, ARM64, linux-container]

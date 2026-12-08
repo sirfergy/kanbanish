@@ -337,7 +337,7 @@ npm run lint:check # Same as lint (alias)
 ### Test Workflow (`.github/workflows/test.yml`)
 
 - Triggers on: push to main, PRs targeting main
-- Runs on: Ubuntu latest, Node 20
+- Runs on: ephemeral self-hosted ARM64 Linux containers, Node 20
 - Steps: checkout → install → lint → test
 
 ### Deploy Workflow (`.github/workflows/deploy-to-github-pages.yml`)
